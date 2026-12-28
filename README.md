@@ -4,7 +4,7 @@
 
 Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jedes Spiel hat seinen eigenen Ordner mit eigener Version, eigenen Mods und eigenen Welten.
 
-**[MacWin herunterladen](https://github.com/grzvt8tyzc-tech/macwin/releases/latest)**
+**[MacWin herunterladen](https://github.com/grzvt8tyzc-tech/macwin/releases/latest)** oder [nachlesen, was neu ist](NEUERUNGEN.md)
 
 ![Startseite von MacWin](start.jpg)
 
@@ -20,9 +20,9 @@ Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jed
 - **RAM und CPU:** kleine Anzeige in MacWin und über dem Spiel
 - **20 Sprachen** und Updates mit einem Klick
 
-| Bild als Inventar | HUD und Farben | Hauptmenü |
+| Bild als Inventar | Farbfilter und Tempo | Hauptmenü |
 | --- | --- | --- |
-| ![Eigenes Bild im Inventar](inventar.jpg) | ![HUD mit Live-Vorschau](hud.jpg) | ![Bewegte Welt im Hauptmenü](menue.jpg) |
+| ![Eigenes Bild im Inventar](inventar.jpg) | ![Regler für das Inventar](regler.jpg) | ![Bewegte Welt im Hauptmenü](menue.jpg) |
 
 ## Installieren
 
@@ -42,6 +42,10 @@ Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jed
 
 - Minecraft: Java Edition, gekauft auf deinem Microsoft-Konto. Dein Passwort sieht MacWin nie.
 - Zurzeit noch den kostenlosen [Prism Launcher](https://prismlauncher.org/). Mojang muss MacWin erst freigeben, der Antrag ist gestellt. Bis dahin startet Minecraft über Prism.
+
+## Updates
+
+Ab Version 4.9 meldet sich MacWin selbst, wenn es eine neue Version gibt. Klick auf den Knopf „Update“, dann wird sie geladen und eingebaut. Ist deine Version älter, lade MacWin einmal neu herunter.
 
 ## Hilfe
 
