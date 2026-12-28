@@ -1,5 +1,15 @@
 # Neuerungen
 
+## 5.5
+
+- Freunde: mit einem Code hinzufügen, chatten und sehen, wer online ist
+- Auf den Server von Freunden gehen, wenn sie es erlauben, oder sie auf deinen einladen
+- Eigenes App-Icon mit 25 Zeichen, eigenen Farben oder einem Bild
+- Zeichen links und rechts neben dem Namen im Launcher
+- Eigene Musik im Hintergrund, auf Wunsch auch im Hauptmenü von Minecraft
+- Spotify-App direkt in MacWin steuern
+- Eigener Hit-Sound und Kill-Sound, ohne Mods
+
 ## 5.4
 
 - Regler wie im Design, jetzt auch für Inventar und Hauptmenü: Schwarzweiß und andere Farbfilter, Effekte, Tempo, Tageszeit, Partikel und Leuchten

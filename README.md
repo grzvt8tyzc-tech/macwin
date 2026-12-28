@@ -17,12 +17,19 @@ Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jed
 - **Hauptmenü:** eigene Bilder oder bewegte 3D-Welten im Hintergrund
 - **Skins und Capes:** sammeln, ansehen und eigene Capes gestalten
 - **Design:** zwölf fertige Stile, 28 Schriften und eigene Farben
+- **Freunde und Chat:** Freunde mit einem Code hinzufügen, schreiben und auf ihren Server gehen, wenn sie es erlauben
+- **Musik und Sounds:** eigene Musik, Spotify-Steuerung, eigener Hit-Sound und Kill-Sound
+- **App-Icon:** Zeichen und Farben aussuchen oder ein eigenes Bild nehmen
 - **RAM und CPU:** kleine Anzeige in MacWin und über dem Spiel
 - **20 Sprachen** und Updates mit einem Klick
 
 | Bild als Inventar | Farbfilter und Tempo | Hauptmenü |
 | --- | --- | --- |
 | ![Eigenes Bild im Inventar](inventar.jpg) | ![Regler für das Inventar](regler.jpg) | ![Bewegte Welt im Hauptmenü](menue.jpg) |
+
+| Freunde und Chat | Hit-Sound und Kill-Sound | App-Icon |
+| --- | --- | --- |
+| ![Freunde und Chat](freunde.jpg) | ![Eigene Sounds](sounds.jpg) | ![Eigenes App-Icon](icon-seite.jpg) |
 
 ## Installieren
 
@@ -42,6 +49,10 @@ Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jed
 
 - Minecraft: Java Edition, gekauft auf deinem Microsoft-Konto. Dein Passwort sieht MacWin nie.
 - Zurzeit noch den kostenlosen [Prism Launcher](https://prismlauncher.org/). Mojang muss MacWin erst freigeben, der Antrag ist gestellt. Bis dahin startet Minecraft über Prism.
+
+## Freunde und Datenschutz
+
+Freunde und Chat sind aus, bis du sie einschaltest. Eine Anfrage kann dir nur schicken, wer deinen Code hat. Nachrichten sind von Ende zu Ende verschlüsselt und laufen über öffentliche Nostr-Relays. Die Betreiber sehen deine IP-Adresse und die Uhrzeit, aber weder Text noch Absender. Deine Serveradresse bekommt ein Freund erst, wenn du es erlaubst.
 
 ## Updates
 
