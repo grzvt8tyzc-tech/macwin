@@ -29,7 +29,7 @@ h1{font-size:clamp(34px,5.4vw,52px)}.hero p{color:var(--soft);font-size:18px}
 .pics{display:grid;gap:20px;margin-top:48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 figure{margin:0}.pics img{border-radius:10px}figcaption{margin-top:10px;font-size:15px}
 #laden{background:var(--pink);color:var(--dark);padding-block:clamp(56px,8vw,96px)}
-#laden .two{display:grid;gap:40px 64px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+#version{margin-top:10px}#laden .two{display:grid;gap:40px 64px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 #laden h3{font-size:26px;font-stretch:125%;font-weight:750;margin-bottom:14px}
 #laden .get{margin:0 0 20px}#laden .get a{background:var(--dark);color:#fff}#laden .get a:hover{background:#3d1160}#laden a:focus-visible{outline-color:var(--dark)}
 #laden ol{margin:0;padding-left:22px;max-width:56ch}#laden li{margin-bottom:8px}
@@ -40,7 +40,7 @@ footer{background:var(--deep);padding-block:40px;color:var(--soft)}footer p+p{ma
 <header class="w"><div class="bar"><img src="icon.png" alt="">MacWin<a href="#laden">Herunterladen</a></div>
 <div class="hero"><h1>Dein Minecraft Launcher für Mac und Windows</h1>
 <div><p>MacWin gibt jedem Spiel einen eigenen Ordner mit eigener Version, eigenen Mods und eigenen Welten. Kostenlos und auf Deutsch, für Minecraft: Java Edition.</p>
-<div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Mac.dmg">Für Mac laden</a><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Windows-Setup.exe">Für Windows laden</a></div></div></div>
+<div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest" data-os="mac">Für Mac laden</a><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest" data-os="win">Für Windows laden</a></div></div></div>
 <img class="shot" src="start.jpg" width="1566" height="978" alt="Startseite von MacWin mit einer violetten 3D-Welt, einem Spielen-Knopf und mehreren Spielen"></header>
 <main><section class="do w"><h2>Das kann MacWin</h2><ul>
 <li><h3>Mehrere Spiele</h3><p>Welten, Mods und Einstellungen eines Spiels kommen den anderen nie in die Quere.</p></li>
@@ -51,14 +51,22 @@ footer{background:var(--deep);padding-block:40px;color:var(--soft)}footer p+p{ma
 <figure><img src="look.jpg" width="1280" height="800" loading="lazy" alt="Design-Menü mit zwölf fertigen Stilen, gewählt ist Neon-Arcade"><figcaption>Design-Menü mit dem Stil „Neon-Arcade“</figcaption></figure>
 <figure><img src="village.jpg" width="774" height="483" loading="lazy" alt="Dorf in der Abenddämmerung hinter der Startseite"><figcaption>Hintergrund „Dorf“</figcaption></figure>
 <figure><img src="winter.jpg" width="774" height="483" loading="lazy" alt="Winterlandschaft bei Nacht hinter der Startseite"><figcaption>Hintergrund „Winter“</figcaption></figure></div></section>
-<section id="laden"><div class="w"><h2>MacWin herunterladen</h2><div class="two">
-<div><h3>Mac</h3><div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Mac.dmg">MacWin-Mac.dmg, 127 MB</a></div>
-<ol><li>Du brauchst einen Mac mit Apple-Chip.</li><li>Öffne die Datei und zieh MacWin in „Programme“.</li><li>Beim ersten Öffnen warnt der Mac, weil MacWin nicht von Apple geprüft ist. Du kannst es unter „Systemeinstellungen“, „Datenschutz & Sicherheit“ erlauben.</li></ol></div>
-<div><h3>Windows</h3><div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Windows-Setup.exe">MacWin-Windows-Setup.exe, 118 MB</a></div>
-<ol><li>Du brauchst Windows mit 64 Bit.</li><li>Öffne die Datei und folge der Installation.</li><li>Windows kann warnen, weil MacWin keine bezahlte Signatur hat. Unter „Weitere Informationen“ kannst du es trotzdem ausführen.</li></ol></div></div>
+<section id="laden"><div class="w"><h2>MacWin herunterladen</h2><p id="version"></p><div class="two">
+<div><h3>Mac</h3><div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest" data-os="mac"><span>Für Mac laden</span></a></div>
+<ol><li>Du brauchst einen Mac mit Apple-Chip.</li><li>Öffne die Datei und zieh MacWin in „Programme“. Ist es eine ZIP-Datei, öffne sie vorher.</li><li>Beim ersten Öffnen warnt der Mac, weil MacWin nicht von Apple geprüft ist. Du kannst es unter „Systemeinstellungen“, „Datenschutz & Sicherheit“ erlauben.</li></ol></div>
+<div><h3>Windows</h3><div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest" data-os="win"><span>Für Windows laden</span></a></div>
+<ol><li>Du brauchst Windows mit 64 Bit.</li><li>Öffne die Datei und folge der Installation. Ist es eine ZIP-Datei, entpacke sie vorher.</li><li>Windows kann warnen, weil MacWin keine bezahlte Signatur hat. Unter „Weitere Informationen“ kannst du es trotzdem ausführen.</li></ol></div></div>
 <div class="need"><p><b>Das brauchst du zum Spielen:</b> Minecraft: Java Edition, gekauft auf deinem Microsoft-Konto, und den kostenlosen Prism Launcher oder den offiziellen Minecraft Launcher. Dort meldest du dich einmal an, dein Passwort sieht MacWin nie.</p>
 <p>MacWin ist ein privates Projekt und noch in Arbeit. Lade es nur von dieser Seite.</p></div></div></section></main>
 <footer><div class="w"><p><b>KEIN OFFIZIELLES MINECRAFT-PRODUKT. NICHT VON MOJANG ODER MICROSOFT GENEHMIGT ODER MIT IHNEN VERBUNDEN.</b></p>
 <p lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
 <p>Minecraft ist eine Marke von Microsoft. MacWin enthält das Spiel nicht.</p></div></footer>
-</body></html>
+<script>
+{ // Holt die neueste Version direkt von GitHub. Klappt das nicht, führen die Knöpfe zur Download-Seite.
+  const kind = n => (/\.exe(\.zip)?$|win/i.test(n.replace(/macwin/i, '')) ? 'win' : /\.dmg(\.zip)?$|mac/i.test(n.replace(/macwin/i, '')) ? 'mac' : '');
+  fetch('https://api.github.com/repos/grzvt8tyzc-tech/macwin/releases/latest').then(r => (r.ok ? r.json() : Promise.reject())).then(r => {
+    for (const a of document.querySelectorAll('[data-os]')) { const f = r.assets.find(x => kind(x.name) === a.dataset.os); if (!f) continue; a.href = f.browser_download_url; const t = a.querySelector('span'); if (t) t.textContent += `, ${Math.round(f.size / 1e6)} MB`; }
+    document.getElementById('version').textContent = `Neueste Version: ${r.name || r.tag_name}`;
+  }).catch(() => {});
+}
+</script></body></html>
