@@ -1,6 +1,54 @@
+<img src="icon.png" width="72" alt="">
+
 # MacWin
 
-Webseite von MacWin, einem Launcher für Minecraft: Java Edition auf Mac und Windows.
-Die Downloads liegen unter „Releases“.
+Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jedes Spiel hat seinen eigenen Ordner mit eigener Version, eigenen Mods und eigenen Welten.
 
-Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.
+**[MacWin herunterladen](https://github.com/grzvt8tyzc-tech/macwin/releases/latest)**
+
+![Startseite von MacWin](start.jpg)
+
+## Das kann MacWin
+
+- **Mod-Loader:** Fabric, NeoForge, Forge und Quilt, oder Minecraft ganz ohne Mods
+- **Mods und Modpacks:** Mods, Shader und Ressourcenpakete von Modrinth, Dateien von CurseForge ziehst du ins Fenster
+- **Eigenes Inventar:** ein Bild einfügen, fertig
+- **Eigenes HUD und Crosshair:** Herzen, Hunger und Leiste gestalten, Crosshair selbst malen
+- **Hauptmenü:** eigene Bilder oder bewegte 3D-Welten im Hintergrund
+- **Skins und Capes:** sammeln, ansehen und eigene Capes gestalten
+- **Design:** zwölf fertige Stile, 28 Schriften und eigene Farben
+- **RAM und CPU:** kleine Anzeige in MacWin und über dem Spiel
+- **20 Sprachen** und Updates mit einem Klick
+
+| Bild als Inventar | HUD und Farben | Hauptmenü |
+| --- | --- | --- |
+| ![Eigenes Bild im Inventar](inventar.jpg) | ![HUD mit Live-Vorschau](hud.jpg) | ![Bewegte Welt im Hauptmenü](menue.jpg) |
+
+## Installieren
+
+**Mac mit Apple-Chip**
+
+1. Lade die Datei mit „Mac“ im Namen. Ist es eine ZIP-Datei, öffne sie zuerst.
+2. Öffne die `.dmg` und zieh MacWin in „Programme“.
+3. Beim ersten Öffnen warnt der Mac, weil MacWin nicht von Apple geprüft ist. Du kannst es unter „Systemeinstellungen“, „Datenschutz & Sicherheit“ erlauben.
+
+**Windows mit 64 Bit**
+
+1. Lade die Datei mit „Windows“ im Namen.
+2. Öffne sie und folge der Installation.
+3. Windows kann warnen, weil MacWin keine bezahlte Signatur hat. Unter „Weitere Informationen“ kannst du es trotzdem ausführen.
+
+## Das brauchst du
+
+- Minecraft: Java Edition, gekauft auf deinem Microsoft-Konto. Dein Passwort sieht MacWin nie.
+- Zurzeit noch den kostenlosen [Prism Launcher](https://prismlauncher.org/). Mojang muss MacWin erst freigeben, der Antrag ist gestellt. Bis dahin startet Minecraft über Prism.
+
+## Hilfe
+
+Etwas geht nicht? Schreib es unter [Issues](https://github.com/grzvt8tyzc-tech/macwin/issues/new). Stürzt Minecraft ab, klick in MacWin auf „Absturz kopieren“ und füg den Text dort ein. Alles dort ist öffentlich: Dein Spielername kann im Text stehen, und Passwörter oder Codes gehören nie hinein.
+
+---
+
+KEIN OFFIZIELLES MINECRAFT-PRODUKT. NICHT VON MOJANG ODER MICROSOFT GENEHMIGT ODER MIT IHNEN VERBUNDEN.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
