@@ -12,7 +12,7 @@ Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jed
 
 - **Mod-Loader:** Fabric, NeoForge, Forge und Quilt, oder Minecraft ganz ohne Mods
 - **Mods und Modpacks:** Mods, Shader und Ressourcenpakete von Modrinth, Dateien von CurseForge ziehst du ins Fenster
-- **Eigenes Inventar:** ein Bild einfügen, fertig
+- **Eigenes Inventar:** ein Bild einfügen, fertig. Dazu gibt es Schwarzweiß und andere Farbfilter, Effekte und das Tempo für bewegte Bilder
 - **Eigenes HUD und Crosshair:** Herzen, Hunger und Leiste gestalten, Crosshair selbst malen
 - **Hauptmenü:** eigene Bilder oder bewegte 3D-Welten im Hintergrund
 - **Skins und Capes:** sammeln, ansehen und eigene Capes gestalten
