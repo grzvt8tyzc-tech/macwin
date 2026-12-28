@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>MacWin: Minecraft Launcher für Mac und Windows</title>
+<meta name="description" content="MacWin ist ein Launcher für Minecraft: Java Edition auf Mac und Windows. Eigene Ordner für jedes Spiel, Fabric, NeoForge, Forge und Quilt, Mods, Shader und ein eigenes Design.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="MacWin Launcher"><meta property="og:description" content="Ein Launcher für Minecraft: Java Edition auf Mac und Windows."><meta property="og:type" content="website">
+<link rel="canonical" href="https://grzvt8tyzc-tech.github.io/macwin/"><meta property="og:image" content="https://grzvt8tyzc-tech.github.io/macwin/start.jpg">
+<style>
+/* Nachtviolett aus der Skyblock-Welt der App, das Rosa des Spielen-Knopfs als einziger Akzent */
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:dark;--bg:#1b0f3a;--deep:#120a28;--ink:#f6f1ff;--soft:#c9bce8;--pink:#ff93e2;--dark:#24083a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+h1,h2{font-stretch:125%;font-weight:750;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:19px;margin:0 0 4px}
+p{margin:0;max-width:62ch}img{display:block;width:100%;height:auto}
+a{color:var(--pink)}a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+header{padding-block:22px 0}
+.bar{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}.bar img{width:36px}
+.bar a{margin-left:auto;font-size:16px;font-weight:500;color:var(--ink);padding:10px 0}
+.hero{padding-block:clamp(28px,5vw,60px) clamp(24px,4vw,44px);display:grid;gap:20px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:end}
+h1{font-size:clamp(34px,5.4vw,52px)}.hero p{color:var(--soft);font-size:18px}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.get a{background:var(--pink);color:var(--dark);font-weight:700;text-decoration:none;border-radius:999px;padding:14px 26px}.get a:hover{background:#ffb4ec}
+.shot{border-radius:14px;box-shadow:0 30px 80px #0009}
+.do{padding-block:clamp(56px,8vw,104px)}
+.do ul{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:28px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.do li p,figcaption{color:var(--soft)}
+.pics{display:grid;gap:20px;margin-top:48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+figure{margin:0}.pics img{border-radius:10px}figcaption{margin-top:10px;font-size:15px}
+#laden{background:var(--pink);color:var(--dark);padding-block:clamp(56px,8vw,96px)}
+#laden .two{display:grid;gap:40px 64px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+#laden h3{font-size:26px;font-stretch:125%;font-weight:750;margin-bottom:14px}
+#laden .get{margin:0 0 20px}#laden .get a{background:var(--dark);color:#fff}#laden .get a:hover{background:#3d1160}#laden a:focus-visible{outline-color:var(--dark)}
+#laden ol{margin:0;padding-left:22px;max-width:56ch}#laden li{margin-bottom:8px}
+.need{margin-top:36px;padding-top:24px;border-top:2px solid var(--dark);max-width:none}.need p+p{margin-top:10px}
+footer{background:var(--deep);padding-block:40px;color:var(--soft)}footer p+p{margin-top:10px}footer b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="w"><div class="bar"><img src="icon.png" alt="">MacWin<a href="#laden">Herunterladen</a></div>
+<div class="hero"><h1>Dein Minecraft Launcher für Mac und Windows</h1>
+<div><p>MacWin gibt jedem Spiel einen eigenen Ordner mit eigener Version, eigenen Mods und eigenen Welten. Kostenlos und auf Deutsch, für Minecraft: Java Edition.</p>
+<div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Mac.dmg">Für Mac laden</a><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Windows-Setup.exe">Für Windows laden</a></div></div></div>
+<img class="shot" src="start.jpg" width="1566" height="978" alt="Startseite von MacWin mit einer violetten 3D-Welt, einem Spielen-Knopf und mehreren Spielen"></header>
+<main><section class="do w"><h2>Das kann MacWin</h2><ul>
+<li><h3>Mehrere Spiele</h3><p>Welten, Mods und Einstellungen eines Spiels kommen den anderen nie in die Quere.</p></li>
+<li><h3>Mod-Loader</h3><p>Fabric, NeoForge, Forge und Quilt, oder Minecraft ganz ohne Mods.</p></li>
+<li><h3>Mods und Pakete</h3><p>Mods, Shader und Ressourcenpakete suchen und direkt hinzufügen.</p></li>
+<li><h3>Dein Design</h3><p>Farben, bewegte 3D-Welten und ein passendes Aussehen für die Menüs im Spiel.</p></li></ul>
+<div class="pics">
+<figure><img src="look.jpg" width="774" height="471" loading="lazy" alt="Einstellungen mit einer Vorschau des Hauptmenüs im Spiel"><figcaption>Vorschau der Menüs im Spiel</figcaption></figure>
+<figure><img src="village.jpg" width="774" height="483" loading="lazy" alt="Dorf in der Abenddämmerung hinter der Startseite"><figcaption>Hintergrund „Dorf“</figcaption></figure>
+<figure><img src="winter.jpg" width="774" height="483" loading="lazy" alt="Winterlandschaft bei Nacht hinter der Startseite"><figcaption>Hintergrund „Winter“</figcaption></figure></div></section>
+<section id="laden"><div class="w"><h2>MacWin herunterladen</h2><div class="two">
+<div><h3>Mac</h3><div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Mac.dmg">MacWin-Mac.dmg, 126 MB</a></div>
+<ol><li>Du brauchst einen Mac mit Apple-Chip.</li><li>Öffne die Datei und zieh MacWin in „Programme“.</li><li>Beim ersten Öffnen warnt der Mac, weil MacWin nicht von Apple geprüft ist. Du kannst es unter „Systemeinstellungen“, „Datenschutz & Sicherheit“ erlauben.</li></ol></div>
+<div><h3>Windows</h3><div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest/download/MacWin-Windows-Setup.exe">MacWin-Windows-Setup.exe, 117 MB</a></div>
+<ol><li>Du brauchst Windows mit 64 Bit.</li><li>Öffne die Datei und folge der Installation.</li><li>Windows kann warnen, weil MacWin keine bezahlte Signatur hat. Unter „Weitere Informationen“ kannst du es trotzdem ausführen.</li></ol></div></div>
+<div class="need"><p><b>Das brauchst du zum Spielen:</b> Minecraft: Java Edition, gekauft auf deinem Microsoft-Konto, und den kostenlosen Prism Launcher oder den offiziellen Minecraft Launcher. Dort meldest du dich einmal an, dein Passwort sieht MacWin nie.</p>
+<p>MacWin ist ein privates Projekt und noch in Arbeit. Lade es nur von dieser Seite.</p></div></div></section></main>
+<footer><div class="w"><p><b>KEIN OFFIZIELLES MINECRAFT-PRODUKT. NICHT VON MOJANG ODER MICROSOFT GENEHMIGT ODER MIT IHNEN VERBUNDEN.</b></p>
+<p lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+<p>Minecraft ist eine Marke von Microsoft. MacWin enthält das Spiel nicht.</p></div></footer>
+</body></html>
