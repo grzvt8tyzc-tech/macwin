@@ -1,5 +1,28 @@
 # What is new
 
+## 6.0
+
+- New: cosmetics. 19 wings, hats, halos, capes, tails and effects, ten ready-made looks, your own colors and sizes. Find them in MacWin under “Cosmetics” and in the Esc menu
+- You see your cosmetics from outside (F5) and in the inventory. Others with MacWin 6.0 on the same server see them too, if both of you turn it on
+- Cosmetics work with Fabric and Minecraft 1.21.9 to 1.21.11
+- MacWin needs less memory, especially while you play
+- Starting is faster: if nothing has changed, MacWin no longer checks every mod online first
+- Mods that make Minecraft faster are added to your games if they were missing
+- Computers with 8 GB now give Minecraft 3 GB instead of 4 GB. You can change that for every game
+
+## 5.9
+
+- Roles next to names, for example VIP, Mod or Admin. Everyone starts as a member, and only the owner of MacWin gives roles
+
+## 5.8
+
+- Move the buttons of the Minecraft main menu wherever you want, and change size, roundness, colors and font
+- Friends and chat right in the main menu
+- Add friends with their Minecraft name instead of a code
+- Music is now in the Esc menu, next to mods
+- Fullbright is built in (press G)
+- Smaller items in your hand
+
 ## 5.7
 
 - New Esc menu in the game: friends, chat, mod settings, design and all buttons from Minecraft. Works with Fabric and Minecraft 1.21.9 to 1.21.11, and you can turn it off in the settings

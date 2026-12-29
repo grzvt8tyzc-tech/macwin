@@ -14,16 +14,20 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 - **Mods and modpacks:** mods, shaders and resource packs from Modrinth. Drag files from CurseForge into the window
 - **Your own inventory:** insert a picture and you are done. There are also color filters, effects and a speed setting for moving pictures
 - **Your own HUD and crosshair:** design hearts, hunger and hotbar, and draw the crosshair yourself
-- **Main menu:** your own pictures or moving 3D worlds in the background
+- **Main menu:** your own pictures or moving 3D worlds in the background. Move the buttons, change their size, shape, colors and font, and open friends and chat from there
+- **Cosmetics:** 19 wings, hats, capes, tails and effects with your own colors and sizes, and ten ready-made looks. Others with MacWin on the same server see them too, if both of you turn it on (Fabric, Minecraft 1.21.9 to 1.21.11)
 - **Skins and capes:** collect them, look at them and design your own capes
 - **Design:** twelve ready-made styles, 28 fonts and your own colors, in the launcher and in the game
-- **Your own Esc menu:** press Esc in the game for friends, chat, mod settings and design (Fabric, Minecraft 1.21.9 to 1.21.11)
-- **See who uses MacWin:** a small moon in the player list, if you turn it on
-- **Friends and chat:** add friends with a code, write to them and join their server if they allow it
+- **Your own Esc menu:** press Esc in the game for friends, chat, mod settings, cosmetics, music and design (Fabric, Minecraft 1.21.9 to 1.21.11)
+- **See who uses MacWin:** a small moon and the role in the player list, if you turn it on
+- **Friends and chat:** add friends with their Minecraft name, write to them and join their server if they allow it
 - **Music and sounds:** your own music, Spotify controls, your own hit sound and kill sound
 - **App icon:** choose a symbol and colors or use your own picture
-- **RAM and CPU:** a small display in MacWin and on top of the game
+- **RAM and CPU:** a small display in MacWin and on top of the game. MacWin frees most of its own memory while you play
+- **Built in:** Fullbright (press G) and smaller items in your hand
 - **20 languages** and updates with one click
+
+![Cosmetics in the Esc menu](cosmetics.jpg)
 
 | Esc menu with chat | Colors and fonts in the game |
 | --- | --- |
@@ -58,9 +62,9 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 
 ## Friends and privacy
 
-Friends and chat are off until you turn them on. Only people who have your code can send you a request. Messages are end-to-end encrypted and travel over public Nostr relays. Their operators can see your IP address and the time, but neither the text nor the sender. A friend only gets your server address when you allow it.
+Friends and chat are off until you turn them on. Whoever enters your Minecraft name can send you a request, and nothing happens until you accept it. So that friends can find you by name, MacWin puts an entry with your public Minecraft player ID on these relays. You can turn that off. Messages are end-to-end encrypted and travel over public Nostr relays. Their operators can see your IP address and the time, but neither the text nor the sender. A friend only gets your server address when you allow it.
 
-The display of other MacWin players is also off until you turn it on. MacWin then sends a sign over the same relays from which nobody can read your name or the server address without already knowing both. The operators can see your IP address.
+The display of other MacWin players is also off until you turn it on. MacWin then sends a sign over the same relays from which nobody can read your name or the server address without already knowing both. The operators can see your IP address. Your cosmetics travel in the same sign, also encrypted.
 
 ## Updates
 
