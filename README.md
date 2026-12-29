@@ -48,7 +48,7 @@ Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jed
 ## Das brauchst du
 
 - Minecraft: Java Edition, gekauft auf deinem Microsoft-Konto. Dein Passwort sieht MacWin nie.
-- Zurzeit noch den kostenlosen [Prism Launcher](https://prismlauncher.org/). Mojang muss MacWin erst freigeben, der Antrag ist gestellt. Bis dahin startet Minecraft über Prism.
+- Sonst nichts. Du meldest dich in MacWin mit Microsoft an, und Minecraft startet direkt.
 
 ## Freunde und Datenschutz
 

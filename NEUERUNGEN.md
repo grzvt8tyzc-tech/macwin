@@ -1,5 +1,12 @@
 # Neuerungen
 
+## 5.6
+
+- Behoben: Dein Design, HUD, Inventar und Hauptmenü kamen im Spiel oft nicht an. MacWin schaltet sie jetzt vor jedem Start ein
+- Im Protokoll steht nach dem Start, ob Minecraft dein Design geladen hat
+- Minecraft startet direkt aus MacWin, der Prism Launcher wird nicht mehr gebraucht
+- Das Minecraft-Fenster öffnet sich so groß wie MacWin
+
 ## 5.5
 
 - Freunde: mit einem Code hinzufügen, chatten und sehen, wer online ist
