@@ -16,12 +16,18 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 - **Your own HUD and crosshair:** design hearts, hunger and hotbar, and draw the crosshair yourself
 - **Main menu:** your own pictures or moving 3D worlds in the background
 - **Skins and capes:** collect them, look at them and design your own capes
-- **Design:** twelve ready-made styles, 28 fonts and your own colors
+- **Design:** twelve ready-made styles, 28 fonts and your own colors, in the launcher and in the game
+- **Your own Esc menu:** press Esc in the game for friends, chat, mod settings and design (Fabric, Minecraft 1.21.9 to 1.21.11)
+- **See who uses MacWin:** a small moon in the player list, if you turn it on
 - **Friends and chat:** add friends with a code, write to them and join their server if they allow it
 - **Music and sounds:** your own music, Spotify controls, your own hit sound and kill sound
 - **App icon:** choose a symbol and colors or use your own picture
 - **RAM and CPU:** a small display in MacWin and on top of the game
 - **20 languages** and updates with one click
+
+| Esc menu with chat | Colors and fonts in the game |
+| --- | --- |
+| ![Esc menu in the game](esc-menu.jpg) | ![Design page of the Esc menu](esc-design.jpg) |
 
 | Picture as inventory | Color filters and speed | Main menu |
 | --- | --- | --- |
@@ -53,6 +59,8 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 ## Friends and privacy
 
 Friends and chat are off until you turn them on. Only people who have your code can send you a request. Messages are end-to-end encrypted and travel over public Nostr relays. Their operators can see your IP address and the time, but neither the text nor the sender. A friend only gets your server address when you allow it.
+
+The display of other MacWin players is also off until you turn it on. MacWin then sends a sign over the same relays from which nobody can read your name or the server address without already knowing both. The operators can see your IP address.
 
 ## Updates
 

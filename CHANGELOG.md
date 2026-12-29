@@ -1,5 +1,14 @@
 # What is new
 
+## 5.7
+
+- New Esc menu in the game: friends, chat, mod settings, design and all buttons from Minecraft. Works with Fabric and Minecraft 1.21.9 to 1.21.11, and you can turn it off in the settings
+- Change colors and fonts of the menu and of Minecraft while you play
+- 27 fonts for the whole game and your own text color in inventories
+- See who else on the server uses MacWin, if you turn it on
+- New app icon: a white moon on black. Your own icon stays
+- Mod Menu is now one of the main mods, so mods have their settings in the game
+
 ## 5.6
 
 - Fixed: your design, HUD, inventory and main menu often did not show up in the game. MacWin now turns them on before every start
