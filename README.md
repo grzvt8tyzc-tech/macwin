@@ -2,68 +2,66 @@
 
 # MacWin
 
-Ein kostenloser Launcher für Minecraft: Java Edition, für Mac und Windows. Jedes Spiel hat seinen eigenen Ordner mit eigener Version, eigenen Mods und eigenen Welten.
+A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has its own folder with its own version, mods and worlds.
 
-**[MacWin herunterladen](https://github.com/grzvt8tyzc-tech/macwin/releases/latest)** oder [nachlesen, was neu ist](NEUERUNGEN.md)
+**[Download MacWin](https://github.com/grzvt8tyzc-tech/macwin/releases/latest)** or [read what is new](CHANGELOG.md)
 
-![Startseite von MacWin](start.jpg)
+![MacWin start page](start.jpg)
 
-## Das kann MacWin
+## What MacWin can do
 
-- **Mod-Loader:** Fabric, NeoForge, Forge und Quilt, oder Minecraft ganz ohne Mods
-- **Mods und Modpacks:** Mods, Shader und Ressourcenpakete von Modrinth, Dateien von CurseForge ziehst du ins Fenster
-- **Eigenes Inventar:** ein Bild einfügen, fertig. Dazu gibt es Schwarzweiß und andere Farbfilter, Effekte und das Tempo für bewegte Bilder
-- **Eigenes HUD und Crosshair:** Herzen, Hunger und Leiste gestalten, Crosshair selbst malen
-- **Hauptmenü:** eigene Bilder oder bewegte 3D-Welten im Hintergrund
-- **Skins und Capes:** sammeln, ansehen und eigene Capes gestalten
-- **Design:** zwölf fertige Stile, 28 Schriften und eigene Farben
-- **Freunde und Chat:** Freunde mit einem Code hinzufügen, schreiben und auf ihren Server gehen, wenn sie es erlauben
-- **Musik und Sounds:** eigene Musik, Spotify-Steuerung, eigener Hit-Sound und Kill-Sound
-- **App-Icon:** Zeichen und Farben aussuchen oder ein eigenes Bild nehmen
-- **RAM und CPU:** kleine Anzeige in MacWin und über dem Spiel
-- **20 Sprachen** und Updates mit einem Klick
+- **Mod loaders:** Fabric, NeoForge, Forge and Quilt, or Minecraft without any mods
+- **Mods and modpacks:** mods, shaders and resource packs from Modrinth. Drag files from CurseForge into the window
+- **Your own inventory:** insert a picture and you are done. There are also color filters, effects and a speed setting for moving pictures
+- **Your own HUD and crosshair:** design hearts, hunger and hotbar, and draw the crosshair yourself
+- **Main menu:** your own pictures or moving 3D worlds in the background
+- **Skins and capes:** collect them, look at them and design your own capes
+- **Design:** twelve ready-made styles, 28 fonts and your own colors
+- **Friends and chat:** add friends with a code, write to them and join their server if they allow it
+- **Music and sounds:** your own music, Spotify controls, your own hit sound and kill sound
+- **App icon:** choose a symbol and colors or use your own picture
+- **RAM and CPU:** a small display in MacWin and on top of the game
+- **20 languages** and updates with one click
 
-| Bild als Inventar | Farbfilter und Tempo | Hauptmenü |
+| Picture as inventory | Color filters and speed | Main menu |
 | --- | --- | --- |
-| ![Eigenes Bild im Inventar](inventar.jpg) | ![Regler für das Inventar](regler.jpg) | ![Bewegte Welt im Hauptmenü](menue.jpg) |
+| ![Your own picture in the inventory](inventory.jpg) | ![Settings for the inventory](sliders.jpg) | ![Moving world in the main menu](main-menu.jpg) |
 
-| Freunde und Chat | Hit-Sound und Kill-Sound | App-Icon |
+| Friends and chat | Hit sound and kill sound | App icon |
 | --- | --- | --- |
-| ![Freunde und Chat](freunde.jpg) | ![Eigene Sounds](sounds.jpg) | ![Eigenes App-Icon](icon-seite.jpg) |
+| ![Friends and chat](friends.jpg) | ![Your own sounds](sounds.jpg) | ![Your own app icon](app-icon.jpg) |
 
-## Installieren
+## Install
 
-**Mac mit Apple-Chip**
+**Mac with an Apple chip**
 
-1. Lade die Datei mit „Mac“ im Namen. Ist es eine ZIP-Datei, öffne sie zuerst.
-2. Öffne die `.dmg` und zieh MacWin in „Programme“.
-3. Beim ersten Öffnen warnt der Mac, weil MacWin nicht von Apple geprüft ist. Du kannst es unter „Systemeinstellungen“, „Datenschutz & Sicherheit“ erlauben.
+1. Download the file with “Mac” in its name. If it is a ZIP file, open it first.
+2. Open the `.dmg` and drag MacWin to “Applications”.
+3. The Mac warns you the first time, because MacWin has not been checked by Apple. You can allow it in “System Settings” under “Privacy & Security”.
 
-**Windows mit 64 Bit**
+**64-bit Windows**
 
-1. Lade die Datei mit „Windows“ im Namen.
-2. Öffne sie und folge der Installation.
-3. Windows kann warnen, weil MacWin keine bezahlte Signatur hat. Unter „Weitere Informationen“ kannst du es trotzdem ausführen.
+1. Download the file with “Windows” in its name.
+2. Open it and follow the setup.
+3. Windows may warn you, because MacWin has no paid signature. “More info” lets you run it anyway.
 
-## Das brauchst du
+## What you need
 
-- Minecraft: Java Edition, gekauft auf deinem Microsoft-Konto. Dein Passwort sieht MacWin nie.
-- Sonst nichts. Du meldest dich in MacWin mit Microsoft an, und Minecraft startet direkt.
+- Minecraft: Java Edition, bought on your Microsoft account. MacWin never sees your password.
+- Nothing else. You sign in to MacWin with Microsoft, and Minecraft starts directly.
 
-## Freunde und Datenschutz
+## Friends and privacy
 
-Freunde und Chat sind aus, bis du sie einschaltest. Eine Anfrage kann dir nur schicken, wer deinen Code hat. Nachrichten sind von Ende zu Ende verschlüsselt und laufen über öffentliche Nostr-Relays. Die Betreiber sehen deine IP-Adresse und die Uhrzeit, aber weder Text noch Absender. Deine Serveradresse bekommt ein Freund erst, wenn du es erlaubst.
+Friends and chat are off until you turn them on. Only people who have your code can send you a request. Messages are end-to-end encrypted and travel over public Nostr relays. Their operators can see your IP address and the time, but neither the text nor the sender. A friend only gets your server address when you allow it.
 
 ## Updates
 
-Ab Version 4.9 meldet sich MacWin selbst, wenn es eine neue Version gibt. Klick auf den Knopf „Update“, dann wird sie geladen und eingebaut. Ist deine Version älter, lade MacWin einmal neu herunter.
+From version 4.9 on, MacWin tells you when there is a new version. Click the “Update” button and MacWin downloads and installs it. If your version is older, download MacWin once more.
 
-## Hilfe
+## Help
 
-Etwas geht nicht? Schreib es unter [Issues](https://github.com/grzvt8tyzc-tech/macwin/issues/new). Stürzt Minecraft ab, klick in MacWin auf „Absturz kopieren“ und füg den Text dort ein. Alles dort ist öffentlich: Dein Spielername kann im Text stehen, und Passwörter oder Codes gehören nie hinein.
+Something does not work? Write it under [Issues](https://github.com/grzvt8tyzc-tech/macwin/issues/new). If Minecraft crashes, click “Copy crash” in MacWin and paste the text there. Everything there is public: your player name can be in the text, and passwords or codes never belong in it.
 
 ---
-
-KEIN OFFIZIELLES MINECRAFT-PRODUKT. NICHT VON MOJANG ODER MICROSOFT GENEHMIGT ODER MIT IHNEN VERBUNDEN.
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
