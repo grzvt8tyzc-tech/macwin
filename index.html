@@ -5,33 +5,33 @@
 <meta property="og:title" content="MacWin launcher"><meta property="og:description" content="A launcher for Minecraft: Java Edition on Mac and Windows."><meta property="og:type" content="website">
 <link rel="canonical" href="https://grzvt8tyzc-tech.github.io/macwin/"><meta property="og:image" content="https://grzvt8tyzc-tech.github.io/macwin/start.jpg">
 <style>
-/* Night violet from the app's Skyblock world, the pink of the play button as the only accent */
+/* Black and white, like the app icon: a white moon on black */
 @font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:dark;--bg:#1b0f3a;--deep:#120a28;--ink:#f6f1ff;--soft:#c9bce8;--pink:#ff93e2;--dark:#24083a}
+:root{color-scheme:dark;--bg:#0c0c0d;--deep:#050505;--ink:#ffffff;--soft:#b4b4b8;--hi:#ffffff;--dark:#0c0c0d}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
 .w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
 h1,h2{font-stretch:125%;font-weight:750;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(28px,4vw,42px)}h3{font-size:19px;margin:0 0 4px}
 p{margin:0;max-width:62ch}img{display:block;width:100%;height:auto}
-a{color:var(--pink)}a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+a{color:var(--hi)}a:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
 header{padding-block:22px 0}
 .bar{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}.bar img{width:36px}
 .bar a{margin-left:auto;font-size:16px;font-weight:500;color:var(--ink);padding:10px 0}
 .hero{padding-block:clamp(28px,5vw,60px) clamp(24px,4vw,44px);display:grid;gap:20px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:end}
 h1{font-size:clamp(34px,5.4vw,52px)}.hero p{color:var(--soft);font-size:18px}
 .get{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.get a{background:var(--pink);color:var(--dark);font-weight:700;text-decoration:none;border-radius:999px;padding:14px 26px}.get a:hover{background:#ffb4ec}
+.get a{background:var(--hi);color:var(--dark);font-weight:700;text-decoration:none;border-radius:999px;padding:14px 26px}.get a:hover{background:#d9d9dc}
 .shot{border-radius:14px;box-shadow:0 30px 80px #0009}
 .do{padding-block:clamp(56px,8vw,104px)}
 .do ul{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:28px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .do li p,figcaption{color:var(--soft)}
 .pics{display:grid;gap:20px;margin-top:48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 figure{margin:0}.pics img{border-radius:10px}figcaption{margin-top:10px;font-size:15px}
-#download{background:var(--pink);color:var(--dark);padding-block:clamp(56px,8vw,96px)}
+#download{background:var(--hi);color:var(--dark);padding-block:clamp(56px,8vw,96px)}
 #version{margin-top:10px}#download p a{color:inherit;font-weight:700}#download .two{display:grid;gap:40px 64px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 #download h3{font-size:26px;font-stretch:125%;font-weight:750;margin-bottom:14px}
-#download .get{margin:0 0 20px}#download .get a{background:var(--dark);color:#fff}#download .get a:hover{background:#3d1160}#download a:focus-visible{outline-color:var(--dark)}
+#download .get{margin:0 0 20px}#download .get a{background:var(--dark);color:#fff}#download .get a:hover{background:#33333a}#download a:focus-visible{outline-color:var(--dark)}
 #download ol{margin:0;padding-left:22px;max-width:56ch}#download li{margin-bottom:8px}
 .need{margin-top:36px;padding-top:24px;border-top:2px solid var(--dark);max-width:none}.need p+p{margin-top:10px}
 footer{background:var(--deep);padding-block:40px;color:var(--soft)}footer p+p{margin-top:10px}footer b{color:var(--ink)}
@@ -63,8 +63,7 @@ footer{background:var(--deep);padding-block:40px;color:var(--soft)}footer p+p{ma
 <figure><img src="hud.jpg" width="1280" height="800" loading="lazy" alt="HUD page with colors and a preview of hearts and hotbar"><figcaption>Colors and HUD with a live preview</figcaption></figure>
 <figure><img src="sliders.jpg" width="1280" height="800" loading="lazy" alt="Settings for the inventory: black and white filter, dark edge, speed and particles"><figcaption>Inventory in black and white, with effects and speed</figcaption></figure>
 <figure><img src="main-menu.jpg" width="1280" height="800" loading="lazy" alt="Preview of the main menu with a violet 3D world behind it"><figcaption>Moving world behind the main menu</figcaption></figure>
-<figure><img src="look.jpg" width="1280" height="800" loading="lazy" alt="Design menu with twelve ready-made styles"><figcaption>Design menu with ready-made styles</figcaption></figure>
-<figure><img src="village.jpg" width="1280" height="800" loading="lazy" alt="Village at dusk behind the start page"><figcaption>“Village” background</figcaption></figure></div></section>
+<figure><img src="look.jpg" width="1280" height="800" loading="lazy" alt="Design menu with twelve ready-made styles"><figcaption>Design menu with ready-made styles</figcaption></figure></div></section>
 <section id="download"><div class="w"><h2>Download MacWin</h2><p id="version"></p><p><a href="https://github.com/grzvt8tyzc-tech/macwin/blob/main/CHANGELOG.md">What is new?</a></p><div class="two">
 <div><h3>Mac</h3><div class="get"><a href="https://github.com/grzvt8tyzc-tech/macwin/releases/latest" data-os="mac"><span>Download for Mac</span></a></div>
 <ol><li>You need a Mac with an Apple chip.</li><li>Open the file and drag MacWin to “Applications”. If it is a ZIP file, open that first.</li><li>The Mac warns you the first time, because MacWin has not been checked by Apple. You can allow it in “System Settings” under “Privacy &amp; Security”.</li></ol></div>
