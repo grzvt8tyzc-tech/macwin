@@ -1,5 +1,24 @@
 # What is new
 
+## 6.2
+
+- 117 new cosmetics, now 136 in total: 44 for your head, 30 wings, 37 capes, 23 tails and two effects around you
+- 28 ready-made looks and a button for a random look
+- Rounder corners: a slider for the Esc menu, and one for the main menu, the options and every button in Minecraft
+- The entries of the Esc menu can be round buttons instead of plain text
+- What you change in the Esc menu now shows up in the launcher right away
+- Fixed: a few texts were still in German in other languages
+
+## 6.1
+
+- Friends can join your singleplayer world. MacWin opens it with the mod e4mc when you allow it
+- Friends see each other’s skins, capes and cosmetics automatically
+- Your own armor: change the color of netherite and other armor and add armor trims. This is only for looks, and only you see it
+- The HUD page has a “Save” button, and things stay where you drag them
+- Cosmetics move more, wings for example
+- Roles have new colors, and the name has the color of the role
+- Fixed: on some servers the Esc menu kept jumping
+
 ## 6.0
 
 - New: cosmetics. 19 wings, hats, halos, capes, tails and effects, ten ready-made looks, your own colors and sizes. Find them in MacWin under “Cosmetics” and in the Esc menu
