@@ -21,7 +21,8 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 - **Design:** twelve ready-made styles, 28 fonts and your own colors, in the launcher and in the game
 - **Your own Esc menu:** press Esc in the game for friends, chat, mod settings, cosmetics, music and design. You choose the colors, the fonts and how round it is (Fabric, Minecraft 1.21.9 to 1.21.11)
 - **See who uses MacWin:** a small moon and the role in the player list, if you turn it on
-- **Friends and chat:** add friends with their Minecraft name, write to them and join their server or their singleplayer world if they allow it. Friends see each other’s skins and capes
+- **Your own server:** start a free server on your own computer with as much RAM as you like, with a new world or a copy of one of yours. Friends join with one click (Fabric)
+- **Friends and chat:** add friends with their Minecraft name, write to them and join their server or their singleplayer world. You decide whether a friend asks every time or may always join. Friends see each other’s skins and capes
 - **Music and sounds:** your own music, Spotify controls, your own hit sound and kill sound
 - **App icon:** choose a symbol and colors or use your own picture
 - **RAM and CPU:** a small display in MacWin and on top of the game. MacWin frees most of its own memory while you play
@@ -34,6 +35,10 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 | --- | --- |
 | ![Cosmetics in the Esc menu](cosmetics.jpg) | ![Purple netherite armor with golden trims](armor.jpg) |
 
+| Your own server | Friends and chat |
+| --- | --- |
+| ![Server page with a running server and three players](server.jpg) | ![Friends page with a chat and a button to join a friend’s server](friends.jpg) |
+
 | Esc menu with chat | Colors and fonts in the game |
 | --- | --- |
 | ![Esc menu in the game](esc-menu.jpg) | ![Design page of the Esc menu with a slider for round corners](esc-design.jpg) |
@@ -42,9 +47,9 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 | --- | --- | --- |
 | ![Your own picture in the inventory](inventory.jpg) | ![Settings for the inventory](sliders.jpg) | ![Main menu with round buttons that you can move](main-menu.jpg) |
 
-| Friends and chat | Hit sound and kill sound | App icon |
-| --- | --- | --- |
-| ![Friends and chat](friends.jpg) | ![Your own sounds](sounds.jpg) | ![Your own app icon](app-icon.jpg) |
+| Hit sound and kill sound | App icon |
+| --- | --- |
+| ![Your own sounds](sounds.jpg) | ![Your own app icon](app-icon.jpg) |
 
 ## Install
 
@@ -69,7 +74,9 @@ A free launcher for Minecraft: Java Edition on Mac and Windows. Every game has i
 
 Friends and chat are off until you turn them on. Whoever enters your Minecraft name can send you a request, and nothing happens until you accept it. So that friends can find you by name, MacWin puts an entry with your public Minecraft player ID on these relays. You can turn that off. Messages are end-to-end encrypted and travel over public Nostr relays. Their operators can see your IP address and the time, but neither the text nor the sender. A friend only gets your server address when you allow it. Friends also get your skin, your cape and your cosmetics this way, and you can turn that off.
 
-When you open your singleplayer world for friends, it runs through the servers of the mod e4mc on the internet. That only happens when you open the world or let a friend in.
+When you open your singleplayer world or start your own server, friends can reach it in two ways. MacWin asks your router to open a port, so that friends connect directly and it lags less. They can see your IP address then. If that does not work, or if you turn it off, the connection goes through the servers of the mod e4mc on the internet. The port is closed again when you leave the world or turn off the server.
+
+Your own server only lets in your friends and the guests you add, unless you change that. Everyone needs a real Minecraft account.
 
 The display of other MacWin players is also off until you turn it on. MacWin then sends a sign over the same relays from which nobody can read your name or the server address without already knowing both. The operators can see your IP address. Your cosmetics travel in the same sign, also encrypted.
 

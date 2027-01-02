@@ -1,5 +1,15 @@
 # What is new
 
+## 6.3
+
+- New: your own server, free of charge. It runs on your computer with your RAM and your storage. Start with a new world or a copy of one of yours, and friends get in with one click. Find it under “Server”. It uses Fabric and stays on while MacWin is open and your computer is awake
+- The server page has settings for RAM, players, render distance and game mode, plus guests, backups and a console
+- “Always allow”: a friend asks once and can then join without asking again. If your world is still closed, MacWin opens it for them
+- “Start right away next time”: joining takes one click
+- Less lag: MacWin tries to connect you and your friends directly. If your router does not allow it, the connection goes through e4mc as before. Friends can see your IP address on a direct connection, and you can turn it off
+- While you play, you can go straight to a friend’s world or server from the Esc menu
+- Fixed: in small windows, the buttons at the top were cut off
+
 ## 6.2
 
 - 117 new cosmetics, now 136 in total: 44 for your head, 30 wings, 37 capes, 23 tails and two effects around you
